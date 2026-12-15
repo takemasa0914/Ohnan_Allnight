@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 646" role="img" aria-label="ALL NIGHT LISTEN OHNAN">
+<defs>
+<path id="A" fill-rule="evenodd" d="M0 179 23 0H89L116 179H69L66 146H49L46 179ZM51 115H65L58 38Z"/>
+<path id="L" d="M0 0H46V143H75V179H0Z"/>
+<path id="N" d="M0 0H39L65 80V0H104V179H64L39 97V179H0Z"/>
+<path id="I" d="M0 0H46V179H0Z"/>
+<path id="G" d="M61 66V42Q61 26 54 26Q46 26 46 42V142Q46 156 54 156Q62 156 62 141V111H53V83H107V179H78L74 166Q58 191 27 180Q0 170 0 136V42Q0 -4 54 -4Q107 -4 107 42V66Z"/>
+<path id="H" d="M0 0H46V64H60V0H107V179H60V104H46V179H0Z"/>
+<path id="T" d="M0 0H102V36H74V179H28V36H0Z"/>
+<path id="S" d="M100 54H57V40Q57 26 50 26Q42 26 42 40Q42 52 53 60L83 81Q102 95 102 130Q102 183 52 183Q0 183 0 141V117H43V140Q43 155 51 155Q59 155 59 139Q59 122 44 111L20 93Q0 78 0 47Q0 -4 51 -4Q100 -4 100 36Z"/>
+<path id="E" d="M0 0H78V36H46V68H75V102H46V143H81V179H0Z"/>
+<path id="O" fill-rule="evenodd" d="M0 49Q0 -4 54 -4Q107 -4 107 49V129Q107 183 54 183Q0 183 0 129ZM46 42V137Q46 154 54 154Q61 154 61 137V42Q61 25 54 25Q46 25 46 42Z"/>
+</defs>
+<rect width="940" height="646" fill="#e60012"/><path d="M15 14H927V233H15ZM15 441H927V632H15Z"/>
+<g fill="white" transform="translate(36 34)"><use xlink:href="#A"/><use xlink:href="#L" x="126"/><use xlink:href="#L" x="211"/><use xlink:href="#N" x="338"/><use xlink:href="#I" x="461"/><use xlink:href="#G" x="526"/><use xlink:href="#H" x="651"/><use xlink:href="#T" x="769"/></g>
+<g transform="translate(194 248) scale(1 .986)"><use xlink:href="#L"/><use xlink:href="#I" x="86"/><use xlink:href="#S" x="145"/><use xlink:href="#T" x="253"/><use xlink:href="#E" x="365"/><use xlink:href="#N" x="451"/></g>
+<g transform="translate(179 452) scale(1 .944)" fill="white"><use xlink:href="#O"/><use xlink:href="#H" x="123"/><use xlink:href="#N" x="249"/><use xlink:href="#A" x="362"/><use xlink:href="#N" x="482"/></g></svg>

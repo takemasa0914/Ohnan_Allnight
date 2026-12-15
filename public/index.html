@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://ohnan-allnight.com/">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="島根県邑南町の人、食、風景、暮らしをめぐるローカルメディア。Ohnanオールナイトの番組と町の情報をつなぎます。">
+<title>Ohnanオールナイト｜島根県邑南町のローカルメディア</title>
+<link rel="icon" href="./img/logo.svg">
+<link rel="preload" href="./img/anton.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="./img/ohnan.webp" as="image">
+<link rel="stylesheet" href="./style.css">
+<script src="./snapshot.js" defer></script>
+<script src="./stories.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body id="top">
+<a href="#main" class="skip">本文へ移動</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+ <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M23.5 6.4c-.3-1.4-1.4-2.4-2.8-2.6C18 3.4 6 3.4 3.3 3.8 1.9 4 .8 5 .5 6.4c-.6 3-.6 8.2 0 11.2.3 1.4 1.4 2.4 2.8 2.6 2.7.4 14.7.4 17.4 0 1.4-.2 2.5-1.2 2.8-2.6.6-3 .6-8.2 0-11.2zM9.5 8.3v7.4l6.5-3.7z"/></symbol>
+ <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.4"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.3" r="1.23" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+ <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.8"/><path d="m16.4 7.6-3 5.8-5.8 3 3-5.8z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 15 9-15 9Z" fill="currentColor" stroke="currentColor"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 14.5a5 5 0 0 0 7.5 0l4-4A5 5 0 1 0 13.4 3.4l-2 2M15 9.5a5 5 0 0 0-7.5 0l-4 4a5 5 0 1 0 7.1 7.1l2-2"/></symbol>
+</svg>
+<header id="mast">
+ <div class="row head wrap">
+ <a class="brand row" href="#top" aria-label="Ohnanオールナイト ホーム"><img src="./img/logo.svg" width="72" height="50" alt="ALL NIGHT LISTEN OHNAN"><span>OHNAN ALLNIGHT</span></a>
+ <nav id="nav" aria-label="メインメニュー">
+  <a class="here" href="#top">ホーム</a><a href="#news">ニュース・SNS</a><a href="#library">特集記事</a><a href="#movies">動画</a><a href="#events">イベント</a><a href="#about">私たちについて</a>
+ </nav>
+ <div class="tools row">
+ <a href="https://www.youtube.com/@ohnan9451" target="_blank" rel="noopener" aria-label="番組のYouTubeチャンネル"><svg class="ic"><use href="#i-youtube"/></svg></a>
+ <a href="#instagram" aria-label="邑南町のInstagram一覧"><svg class="ic"><use href="#i-instagram"/></svg></a>
+ <span class="line"></span>
+ <button data-search aria-label="サイト内検索"><svg class="ic"><use href="#i-search"/></svg></button>
+ <button id="mobile" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-menu"/></svg></button>
+ </div>
+ </div>
+</header>
+<main id="main">
+<section class="hero" aria-label="巻頭特集" aria-roledescription="カルーセル">
+ <img class="land" id="land" alt="" src="./img/ohnan.webp" fetchpriority="high">
+ <div class="wrap hero-wrap">
+ <div class="cover">
+ <div class="row eyebrow"><svg viewBox="0 0 60 32" aria-hidden="true"><path d="M2 14v4 M7 10v12 M12 5v22 M17 12v8 M22 8v16 M27 2v28 M32 7v18 M37 11v10 M42 6v20 M47 11v10 M52 13v6 M57 15v2"/></svg><span id="place">OHNAN, SHIMANE</span></div>
+ <div aria-live="polite" aria-atomic="true" id="coverText">
+ <h1>邑南町、<br>まだまだ面白い<span>。</span></h1>
+ <p>島根県邑南町の人、食、遊び、暮らしを届けるローカルメディア。</p>
+ </div>
+ <div class="row ctas">
+ <button class="btn primary" id="watch"><svg class="ic"><use href="#i-play"/></svg><span>動画を観る</span></button>
+ <a href="#library" id="explore" class="btn ghost"><svg class="ic"><use href="#i-compass"/></svg><span>町をめぐる</span></a>
+ </div></div>
+ <div class="pager row"><div class="row count"><span id="cur">01</span><span class="track"><span id="progress"></span></span><span>03</span></div>
+ <button id="prev" aria-label="前の特集"><svg class="ic"><use href="#i-prev"/></svg></button><button id="next" aria-label="次の特集"><svg class="ic"><use href="#i-next"/></svg></button></div>
+ </div>
+</section>
+<section id="news" class="wrap section first" aria-labelledby="newsTitle">
+ <div class="bar newsBar"><h2 id="newsTitle"><b>NEWS</b><span>邑南町のニュース・SNS</span></h2>
+ <div class="jumps row"><a href="#updates-top">新着一覧</a><a href="#feed/briefs">要約を読む</a><a href="#social">SNS・動画を見る<svg class="ic"><use href="#i-next"/></svg></a></div></div>
+ <div id="digest"></div>
+ <div id="updates-top"><div id="social"></div>
+ <div class="wireHead"><h3>まちの新着</h3><span id="stamp" class="meta" role="status"></span></div>
+ <div class="newsLayout">
+ <div class="newsAside">
+ <div id="sources" class="filters" role="group" aria-label="まちの新着を情報源で絞り込む"></div>
+ <div class="direct" id="direct"><p>地域の公式アカウント</p>
+ <a href="#instagram"><svg class="ic"><use href="#i-instagram"/></svg>Instagram 一覧</a>
+ <a href="https://x.com/ohnan_sns" target="_blank" rel="noopener noreferrer">邑南町のX ↗</a>
+ <a href="https://x.com/KankoOhnan" target="_blank" rel="noopener noreferrer">観光協会のX ↗</a>
+ <a href="https://www.town.ohnan.lg.jp/soshiki/3/1503.html" target="_blank" rel="noopener noreferrer">町の公式LINE ↗</a>
+ </div></div>
+ <div class="stream"><div class="streamBar"><strong id="resultCount" role="status"></strong><label class="period">発信・更新日<select id="period"><option value="0">全期間</option><option value="7">直近７日</option><option value="30">直近30日</option></select></label></div><div id="updates" class="list"></div><div class="more" id="newsMore"></div></div>
+ </div>
+ </div>
+</section>
+<section class="grey" id="library"><div class="wrap section">
+ <div class="bar"><h2><b>PICK UP</b><span>注目の記事</span></h2>
+ <div class="filters" id="categories" role="group" aria-label="記事を絞り込む"></div></div>
+ <div class="cards" id="stories"></div><div class="more" id="storyMore"></div>
+</div></section>
+<section class="wrap section" id="movies">
+ <div class="bar"><h2><b>VIDEOS</b><span>動画アーカイブ</span></h2><div class="filters" id="channels" role="group" aria-label="動画の絞り込み"></div></div>
+ <div id="videos" class="cards"></div><div id="videoMore" class="more"></div>
+</section>
+<section id="events" class="grey"><div class="wrap section">
+ <div class="bar"><h2><b>EVENTS</b><span>イベント・参加募集</span></h2>
+ <a class="inline row" href="https://www.town.ohnan.lg.jp/calendar/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-calendar"/></svg>町のカレンダー</a></div>
+ <div id="spotlight"></div><div class="list" id="eventNews"></div>
+ <p class="meta">一覧の日付は発信元の更新日です。開催日時や受付状況は各主催者の案内をご確認ください。</p>
+</div></section>
+<section id="instagram" class="section wrap">
+ <div class="bar"><h2><b>INSTAGRAM</b><span>まちの発信者</span></h2></div>
+ <div id="accounts"></div><div id="posts"></div>
+</section>
+<section class="grey" id="about"><div class="section wrap about">
+ <img src="./img/hosts.webp" loading="lazy" alt="Ohnanオールナイトの小泉篤と武田正文">
+ <div><h2><b>ABOUT</b><span>私たちについて</span></h2>
+ <h3>始まりは、矢上での昼ごはん。</h3>
+ <p>2021年2月、矢上高校での授業を終えた小泉篤と武田正文。ふたりが近くのポンドで始めたおしゃべりが、Ohnanオールナイトの最初の放送でした。</p>
+ <p>ゲストから次の友だちへ。そんなふうに広がったご縁を、今度は人からお店へ、祭りから町の暮らしへ。ここに住む人も、初めて来る人も、遠くから関わる人も、一緒に邑南町を面白がってくれたらうれしいです。</p>
+ <div class="row action"><button class="btn ghost" data-story="start">番組のはじまり</button><a class="btn primary" href="https://www.youtube.com/@ohnan9451" target="_blank" rel="noopener"><svg class="ic"><use href="#i-youtube"/></svg>YouTube</a></div>
+ </div>
+</div></section>
+<noscript>記事や動画の一覧を見るにはJavaScriptを有効にしてください。<a href="https://www.youtube.com/@ohnan9451">番組のYouTubeへ</a></noscript>
+</main>
+<footer class="wrap"><div class="row foot"><a class="brand row" href="#top"><img src="./img/logo.svg" alt="" width="63" height="43">OHNAN ALLNIGHT</a><button id="credits">掲載情報・出典について</button><a href="https://ohnan-allnight.com/guest/">歴代ゲスト</a><a href="https://ohnan-allnight.com/aboutus/">番組の記録</a><a href="#top">ページ上部へ</a></div><div class="row fine"><span>© Ohnan Allnight</span><span>島根県邑南町の独立系地域メディア</span></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle"><button class="close" aria-label="閉じる" autofocus><svg class="ic"><use href="#i-close"/></svg></button><div id="pane"></div></dialog>
+</body>
+</html>

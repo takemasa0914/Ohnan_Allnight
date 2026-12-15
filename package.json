@@ -1,0 +1,8 @@
+{
+  "name": "ohnan-allnight",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs", "start": "node dev.mjs", "test": "node --test tests/*.test.mjs"},
+  "engines": {"node": ">=22"}
+}
