@@ -210,3 +210,10 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(6px)}
 }
 @media(max-width:380px){.jumps a{font-size:.79rem}.jumps a:not(:last-child):after{display:none}.period{gap:5px;font-size:.75rem}.period select{padding-inline:4px}.streamBar strong{font-size:.82rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.story-index{text-align:center;margin-top:24px}
+.story-index a{display:inline-flex;padding:10px 0}
+#analytics-settings{padding-bottom:20px;font-size:.9rem;color:#d2d2d2}
+#analytics-settings summary{cursor:pointer;padding:8px 0;width:fit-content}
+#analytics-settings p{margin:10px 0;max-width:70em}
+#analytics-settings button,#analytics-settings a{text-decoration:underline;text-underline-offset:4px;color:white}
+#analytics-settings button{min-height:44px}

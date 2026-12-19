@@ -9,6 +9,8 @@ const unique=(items,prop)=>[...new Map(items.map(i=>[i[prop],i])).values()];
 const feeds={...window.ohnanData};
 const readFeed=k=>feeds[k]?.items||[];
 const storyFor=s=>stories.find(x=>x.slug===s);
+const storyPath=slug=>'/stories/'+encodeURIComponent(slug)+'/';
+const standalone=window.ohnanStandalone||location.protocol==='file:';
 const state={category:'すべて',stories:6,source:'all',news:6,channel:'show',videos:6,slide:0};
 const sourceNames={all:'すべて',social:'SNS・動画',press:'報道',briefs:'要約あり',voices:'みんなのnote',town:'暮らし・町政',notice:'募集・参加',tourism:'観光・お店',school:'矢上高校',welfare:'福祉・仕事',magazine:'広報おおなん',train:'江の川鐵道',note:'協力隊のnote'};
 const channelNames={show:'Ohnanオールナイト',archive:'ゲスト・ロケ',press:'地元ニュース',townVideo:'町の公式動画',partner:'地域の動画'};
@@ -62,7 +64,7 @@ function more(id,field,total,render,label,step=6){
 }
 function storyGrid(){
   const list=stories.filter(s=>state.category==='すべて'||s.category===state.category);
-  $('#stories').innerHTML=list.slice(0,state.stories).map((s,i)=>'<button class="tile" data-story="'+s.slug+'"><span class="art"><img '+(i>=3?'loading="lazy"':'')+' src="'+img(s.image)+'" alt=""><span class="tag">'+s.category+'</span>'+(s.videos?'<span class="play" aria-label="関連動画あり">'+icon('play')+'</span>':'')+'</span><span class="title">'+esc(s.title)+'</span><span class="meta">'+icon('pin')+s.area+'</span></button>').join('');
+  $('#stories').innerHTML=list.slice(0,state.stories).map((s,i)=>'<a class="tile" href="'+(standalone?'#story/'+s.slug:storyPath(s.slug))+'"><span class="art"><img '+(i>=3?'loading="lazy"':'')+' src="'+img(s.image)+'" alt=""><span class="tag">'+s.category+'</span>'+(s.videos?'<span class="play" aria-label="関連動画あり">'+icon('play')+'</span>':'')+'</span><span class="title">'+esc(s.title)+'</span><span class="meta">'+icon('pin')+s.area+'</span></a>').join('');
   more('#storyMore','stories',list.length,storyGrid,'もっと記事を読む');
 }
 const cats=['すべて','人・仕事','食・お店','おでかけ','祭り・文化','暮らし'];
@@ -273,8 +275,15 @@ function eventInfo(){
   display('<div class="kind">イベント　／　矢上</div><h2 id="modalTitle">イルミで飾ろう！</h2><p>2026年12月13日（日）から2027年2月末まで、香木の森公園といわみ温泉 霧の湯の２カ所で、17時から21時まで点灯予定です。</p><p>天候によって予定が変わることがあります。お出かけ前には「やまんばの里 矢上」の最新のお知らせを確認してください。</p>'+out(tour+'2335','邑南町観光協会の開催案内','related')+out(insta('yamanbanosato'),icon('instagram')+'やまんばの里 矢上','related')+out(insta('kouboku_park'),icon('instagram')+'香木の森・霧の湯','related')+'<h3>会場の近くで</h3>'+relate(storyFor('kouboku'))+'<div class="action row">'+share()+'</div>');
 }
 function openItem(type,id,write=true){
-  if(type==='story'&&storyFor(id))article(storyFor(id));
-  else if(type==='video'&&videoFor(id))movie(videoFor(id));
+  if(type==='story'&&storyFor(id)){
+    if(write&&!standalone){location.assign(storyPath(id));return true}
+    article(storyFor(id));
+    window.gtag?.('event','story_open',{content_id:id});
+  }
+  else if(type==='video'&&videoFor(id)){
+    movie(videoFor(id));
+    window.gtag?.('event','video_open',{video_id:id});
+  }
   else if(type==='event'&&id==='illumination')eventInfo();
   else return false;
   if(write){const newHash='#'+type+'/'+id;if(location.hash!==newHash)history.pushState(null,'',newHash)}
@@ -322,8 +331,10 @@ document.addEventListener('click',async e=>{
   if(el.hasAttribute('data-key')){$('#query').value=el.dataset.key;searchResults()}
   if(el.hasAttribute('data-copy')){
     const label=el.nextElementSibling;
-    try{await navigator.clipboard.writeText(location.href);label.textContent='コピーしました'}
-    catch{label.textContent=location.href}
+    const slug=location.hash.startsWith('#story/')&&location.hash.slice(7);
+    const url=slug&&storyFor(slug)?new URL(storyPath(slug),location.origin).href:location.href;
+    try{await navigator.clipboard.writeText(url);label.textContent='コピーしました'}
+    catch{label.textContent=url}
   }
 });
 

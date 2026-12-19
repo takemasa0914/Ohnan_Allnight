@@ -1,7 +1,7 @@
 // 取材記事と番組の対応表。日付は動画の公開日と記事の日付を混同しない。
 const wp='https://ohnan-allnight.com/', tour='https://ohnan-kanko.com/ohnanpost/';
 const insta=name=>'https://www.instagram.com/'+name+'/';
-const origins=wp+'ohnanオールナイトはじめました/', summer=wp+'お久しぶりです。ohnanオールナイトです。';
+const origins=wp+'ohnanオールナイトはじめました/', summer=wp+'お久しぶりです。ohnanオールナイトです。/';
 const archives=[
  ['qq1HIZ4bQoo','やまんば祭り2024【アフタートーク】','festival','summer'],
  ['YEf3NhqKllU','やまんば祭り、司会の相談を生配信で','festival','summer'],

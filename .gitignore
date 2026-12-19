@@ -11,3 +11,7 @@ public/kegohidaka/
 public/ohnanオールナイトはじめました/
 public/お久しぶりです。ohnanオールナイトです。/
 public/sitemap.xml
+public/stories/
+.env*
+!.env.example
+*.bundle

@@ -1,6 +1,11 @@
 {
   "buildCommand": "node build.mjs",
   "outputDirectory": "public",
+  "redirects": [
+    { "source": "/category/%E3%82%B2%E3%82%B9%E3%83%88", "destination": "/guest/", "permanent": true },
+    { "source": "/category/%E3%83%AD%E3%82%B1", "destination": "/roke/", "permanent": true },
+    { "source": "/category/uncategorized", "destination": "/stories/", "permanent": true }
+  ],
   "functions": {
     "api/feed.js": {
       "maxDuration": 30,
@@ -21,7 +26,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; frame-src https://www.youtube-nocookie.com; img-src 'self' https://i.ytimg.com data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'"
+          "value": "default-src 'self'; frame-src https://www.youtube-nocookie.com; img-src 'self' https://i.ytimg.com data: https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://region1.analytics.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'"
         }
       ]
     }
