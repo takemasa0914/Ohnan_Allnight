@@ -2,6 +2,9 @@
   "buildCommand": "node build.mjs",
   "outputDirectory": "public",
   "redirects": [
+    { "source": "/category/%E3%82%B2%E3%82%B9%E3%83%88/", "destination": "/guest/", "permanent": true },
+    { "source": "/category/%E3%83%AD%E3%82%B1/", "destination": "/roke/", "permanent": true },
+    { "source": "/category/uncategorized/", "destination": "/stories/", "permanent": true },
     { "source": "/category/%E3%82%B2%E3%82%B9%E3%83%88", "destination": "/guest/", "permanent": true },
     { "source": "/category/%E3%83%AD%E3%82%B1", "destination": "/roke/", "permanent": true },
     { "source": "/category/uncategorized", "destination": "/stories/", "permanent": true }
