@@ -57,6 +57,8 @@ test('Generated pages are reachable, canonical, described and measured once',t=>
     assert.ok(search.some(r=>r.slug===g.slug&&r.title===g.title&&r.text.includes(g.lead)),path);
     assert.ok(html.includes('確認日　<time datetime="2026-12-20">'),path);
     assert.ok(html.includes('href="/stories/'),path);
+    if(g.comparison)assert.ok(html.includes('<caption>'+g.comparison[0]+'</caption>'),path);
+    assert.ok(stories.some(s=>read('/stories/'+s.slug+'/index.html').includes('href="'+path+'"')),path);
     for(const [label,url] of g.links){
       assert.equal(new URL(url).protocol,'https:');
       assert.ok(html.includes(label.replaceAll('&','&amp;')),label);

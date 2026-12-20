@@ -52,3 +52,12 @@
  .guide .topics a{padding:5px 13px;font-size:.875rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.guide table{margin:22px 0 32px;width:100%;border-collapse:collapse;font-size:clamp(.9rem,1.6vw,1rem);line-height:1.7}
+.guide caption{text-align:left;font-size:1.05rem;font-weight:bold;margin-bottom:10px}
+.guide td,.guide th{padding:12px 14px;border-bottom:1px solid #484848;text-align:left;vertical-align:top}
+.guide th[scope=row]{min-width:6em;width:35%}
+.guide thead{background:#292929}
+.guide tbody{background:#151515}
+.guide tbody td{color:#ddd}
+.guide article section+.landscape{margin-top:26px}
+@media(max-width:560px){.guide th,.guide td{padding:10px 8px}.guide table{font-size:.88rem}}
