@@ -78,7 +78,7 @@ const stories=[
  credit:'しまね観光ナビ（島根県観光連盟）',links:[['小松さんの手しごとの記録｜note','https://note.com/ohnan_okoshi/n/n721445997b8a'],['道の駅の施設案内','https://www.kankou-shimane.com/destination/75875'],['産直市のInstagram',insta('ekimizuho_sancyokumizuho')]],next:'ajitei'},
  {slug:'kagura',category:'祭り・文化',area:'石見',image:'kagura',title:'神楽の夜、誰を迎えるのか。舞台から、一歩奥へ。',
  text:['面の表情、きらびやかな衣裳、太鼓の音。邑南町の公式映像で石見神楽を見たら、今度は、何のために人が集まるのかをたどってみましょう。','石見地方に伝わる大元神楽は、地域の守り神である大元神をまつるもの。邑南町観光協会の解説では、神を迎え、人がともに過ごし、五穀豊穣を願う営みが紹介されています。映像の石見神楽と、土地に根づいた大元神楽。それぞれの入り口を並べました。'],
- credit:'邑南町公式YouTube',links:[['大元神楽とは｜邑南町観光協会',tour+'878'],['邑南町の祭りと神楽',tour+'category/matsurikagura']],videos:['1rMqrhI1F6Q'],next:'summer'},
+ credit:'邑南町公式YouTube',links:[['大元神楽とは｜邑南町観光協会',tour+'878'],['邑南町の祭りと神楽',tour+'category/matsurikagura'],['ガイド　邑南町の年間イベントと祭り｜春のしだれ桜から冬のイルミネーションまで',wp+'blog/events/']],videos:['1rMqrhI1F6Q'],next:'summer'},
  {slug:'hidaka',category:'人・仕事',area:'邑南町',image:'hidaka',title:'「断れない男」が、みんなに頼みたいこと。日高健吾さんの回。',
  text:['日高健吾さんが番組に寄せた自己紹介は、驚くほど短いものでした。自分は人からの頼みを断れない。だから自分が何かをお願いしたときには、みなさんも助けてほしい、と。','人に頼られる人が、人を頼るにはどうしたらいいのか。そんな問いをそばに置いて、Vol.63をどうぞ。'],
  links:[['ゲスト紹介｜日高健吾さん',wp+'kegohidaka/']],videos:['sdY0vi-KMCE'],next:'fujiya'},
