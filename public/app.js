@@ -305,8 +305,10 @@ function searchResults(){
   const results=[];
   function result(meta,title,action,value){
     const text='<small>'+esc(meta)+'</small><strong>'+esc(title)+'</strong>';
+    if(action==='guide'){results.push('<a class="result" href="/blog/'+esc(value)+'/">'+text+'</a>');return}
     results.push(action==='link'?out(value,text,'result'):'<button class="result" data-'+action+'="'+esc(value)+'">'+text+'</button>');
   }
+  for(const g of window.ohnanGuides||[])if(match([g.category,g.title,g.text].join(' ')))result('ガイド　'+g.category,g.title,'guide',g.slug);
   for(const s of stories)if(match([s.category,s.area,s.title,...s.text].join(' ')))result('記事　'+s.category+' / '+s.area,s.title,'story',s.slug);
   if(today()<='2027-02-28'&&match('イルミで飾ろう！ 香木の森公園 いわみ温泉 霧の湯 矢上'))result('イベント','イルミで飾ろう！','event','illumination');
   for(const v of videoMap())if(match(v.source+' '+v.title+' '+(v.date||'')))result('動画　'+v.source,v.title,'video',v.id);
