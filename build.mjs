@@ -1,3 +1,5 @@
+import {loadPhotos} from './lib/guide-photos.mjs';
+await loadPhotos();
 import './lib/archive.mjs';
 import {collect} from './lib/sources.mjs';
 import fs from 'node:fs/promises';
