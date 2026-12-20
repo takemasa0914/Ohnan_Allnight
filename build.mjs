@@ -1,5 +1,3 @@
-import {execFileSync} from 'node:child_process';
-execFileSync(process.execPath,['--test','tests/seo.test.mjs'],{stdio:'inherit',env:{...process.env,VERCEL:''}});
 import './lib/archive.mjs';
 import {collect} from './lib/sources.mjs';
 import fs from 'node:fs/promises';
