@@ -22,10 +22,12 @@ const pressLinks=[
   {key:'press',source:'BSS山陰放送',title:'宇都井駅にともる、住民とつくる里山の灯り',date:'2026-11-21',url:'https://newsdig.tbs.co.jp/articles/bss/3103293?display=1'},
   {key:'press',source:'BSS山陰放送',title:'INAKAイルミを支える、大学生や移住者たち',date:'2025-12-30',url:'https://newsdig.tbs.co.jp/articles/-/2319308?display=1'}
 ];
-// 2026年12月12日（日本時間）に各リンク先で確認。date は発信日。更新された同一URLには古い要約を付けない。
-const edition='2026-12-12';
+// 2026年12月21日（日本時間）に各リンク先で確認。date は発信日。更新された同一URLには古い要約を付けない。
+const edition='2026-12-21';
 const municipal='https://www.town.ohnan.lg.jp/soshiki/';
 const briefs=[
+ {slug:'ohnansho-illust',key:'town',source:'邑南町',date:'2026-12-16',url:municipal+'10/10117.html',topic:'暮らし',
+  title:'オオナン・ショウに新イラスト11種類が追加',summary:'町の公式キャラクター「オオナン・ショウ」に、神楽やご飯を食べる姿、桜、スキー、稲束など11種類の新規デザインが登場。町のホームページからダウンロードして利用できます。'},
  {slug:'soba',key:'press',source:'TSKさんいん中央テレビ',date:'2026-12-11',url:'https://www.fnn.jp/articles/-/1169861',clip:'rWtUviFwxo4',topic:'食・人',
   title:'井原のそば打ち、９年の活動に奨励賞',summary:'町内産のそばを、子どもや海外からの留学生と一緒に打つ。食と農業の面白さを伝えてきた井原そばづくり同好会が、県民いきいき活動奨励賞を受けました。'},
  {slug:'line',key:'town',source:'邑南町',date:'2026-12-11',url:municipal+'3/10094.html',topic:'暮らし',
